@@ -15,7 +15,7 @@
 
 <br>
 
-### 🔴 [View Live Power BI Dashboard](https://app.powerbi.com/groups/me/reports/90fb40a0-9359-4ef1-83dd-0d78bb2f56c0/1e951ce58e30e5c58486?experience=power-bi)
+### 🔴 [View Live Power BI Dashboard]([https://app.powerbi.com/groups/me/reports/90fb40a0-9359-4ef1-83dd-0d78bb2f56c0/1e951ce58e30e5c58486?experience=power-bi](https://app.powerbi.com/view?r=eyJrIjoiZTBjYTJiZmEtODg4NS00Y2Q5LTgxODgtMjZmYjhjZjVjMjA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9))
 
 📄 [View Full Dashboard PDF](06_Report/Business-Performance-Decision-Analytics.pdf)
 

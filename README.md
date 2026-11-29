@@ -15,9 +15,10 @@
 
 <br>
 
-### 🔴 [View Live Power BI Dashboard]([https://app.powerbi.com/view?r=eyJrIjoiZTBjYTJiZmEtODg4NS00Y2Q5LTgxODgtMjZmYjhjZjVjMjA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9])
+### 🔴 Live Interactive Dashboard
 
-📄 [View Full Dashboard PDF](06_Report/Business-Performance-Decision-Analytics.pdf)
+[![View Live Dashboard](https://img.shields.io/badge/VIEW-LIVE_POWER_BI_DASHBOARD-yellow?style=for-the-badge&logo=powerbi&logoColor=white)](https://app.powerbi.com/view?r=eyJrIjoiZTBjYTJiZmEtODg4NS00Y2Q5LTgxODgtMjZmYjhjZjVjMjA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+
 
 </div>
 
